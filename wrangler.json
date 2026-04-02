@@ -1,0 +1,19 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "phathanhnghean",
+	"compatibility_date": "2024-12-01",
+	"compatibility_flags": [
+		"nodejs_compat"
+	],
+	"pages_build_output_dir": "dist",
+	"vars": {
+		"TURSO_DATABASE_URL": "libsql://hanghangctn-naq5219.aws-ap-northeast-1.turso.io",
+		"TURSO_AUTH_TOKEN": "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCJ9.eyJhIjoicnciLCJpYXQiOjE3Njg4MzY5MDMsImlkIjoiNzVkZmRmNzctYzY0Zi00MGZjLWFmYzQtYjllOTlhYzM3Y2MxIiwicmlkIjoiZjU4NWQwYmUtY2Y3NS00ZDhiLTljN2EtYzMxN2U3OWZmMTQ1In0.pIOsO3nuoEln9_d03XO8S8km6HQ3GfXIwXqnw9uMAHuMt5_A-reI9HoTGXpdPnEJRIMMTG1v6OgxoiVLFnFuCQ"
+	},
+	"r2_buckets": [
+		{
+			"binding": "BLOB",
+			"bucket_name": "phathanhnghean-blob"
+		}
+	]
+}
